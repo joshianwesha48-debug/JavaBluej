@@ -5,7 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class wrokshop
+public class workshop
 {
     int age; //instance variable
     static int qty;// static variable
@@ -15,10 +15,12 @@ public class wrokshop
         // <className> <variable>=new <classname>();
         int age=18;// local variable
         
-        WorkshopC1 V1= new WorkshopC1();// calling instane variable in static methos
-        System.out.println(v1.age);
+        workshop V1= new workshop();// calling instane variable in static methos
+        System.out.println(V1.age);
         
         System.out.println(age);
-        System.out.println(WorkshopC1.qty);
+        System.out.println(workshop.qty);
+        
+        System.out.println("Third week of programming");
     }
 }
